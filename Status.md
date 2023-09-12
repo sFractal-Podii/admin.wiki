@@ -1,3 +1,6 @@
+# Project Priorities
+https://github.com/orgs/sFractal-Podii/projects/1
+
 # GitHub Links
 
 | Project | Ver | link |
