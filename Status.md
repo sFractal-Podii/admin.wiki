@@ -2,6 +2,12 @@
 https://github.com/orgs/sFractal-Podii/projects/1
 
 # GitHub Links
+* OpenC2
+   - [dev](https://github.com/sFractal-Podii/openc2/tree/develop)
+   - [main](https://github.com/sFractal-Podii/openc2)
+   - [rel](https://github.com/sFractal-Podii/openc2/releases)
+
+
 
 | Project | Ver | link |
 | ------------- | ------------- | ------------- |
