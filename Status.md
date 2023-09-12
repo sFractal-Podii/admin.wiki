@@ -4,12 +4,10 @@
 
 # Status
 
-| ------------- | ------------- | Project  | Instance |
+| Project | Instance | Date | Release|
 | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-| Project | Instance | Date | Release |
-|
+| OpenC2  | lib  | Date  | Release  |
+| OpenC2Test | Production | Date | Release |
 | OpenC2 | lib | Date | Release |
 | OpenC2Test | Production | Date | Release |
 |   | Alpha | Date | Release |
