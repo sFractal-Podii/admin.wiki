@@ -4,8 +4,8 @@
 
 # Status
 
-| First Header  | Second Header |
-| ------------- | ------------- |
+| ------------- | ------------- | Project  | Instance |
+| ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Project | Instance | Date | Release |
