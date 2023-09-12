@@ -6,7 +6,7 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | Project | Dev | Main | Releases |
 | ------------- | ------------- | ------------- | ------------- |
 | OpenC2 | [dev](https://github.com/sFractal-Podii/openc2/tree/develop) | [main](https://github.com/sFractal-Podii/openc2) | [rel](https://github.com/sFractal-Podii/openc2/releases) |
-| OpenC2Test | [dev]() | [main]() | [rel]() |
+| OpenC2Test | [dev](https://github.com/sFractal-Podii/open-c2-test) | no main | [rel](https://github.com/sFractal-Podii/open-c2-test/releases) |
 | QuadBlockQuiz | [dev]() | [main]() | [rel]() |
 | TwinklyMaHa | [dev]() | [main]() | [rel]() |
 | TwinklyHaHa | [dev]() | [main]() | [rel]() |
