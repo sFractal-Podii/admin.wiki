@@ -8,8 +8,6 @@
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
-
-
 | Project | Instance | Date | Release |
 |
 | OpenC2 | lib | Date | Release |
