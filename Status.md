@@ -5,9 +5,9 @@ https://github.com/orgs/sFractal-Podii/projects/1
 
 | Project | Ver | link |
 | ------------- | ------------- | ------------- |
-| OpenC2 | dev | link |
-|   | main | link |
-|   | rel | link |
+| OpenC2 | dev | [link](https://github.com/sFractal-Podii/openc2/tree/develop) |
+|   | main | [link](https://github.com/sFractal-Podii/openc2) |
+|   | rel | [link](https://github.com/sFractal-Podii/openc2/releases) |
 | OpenC2Test | dev | link |
 |   | main | link |
 |   | rel | link |
