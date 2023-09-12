@@ -6,8 +6,6 @@
 
 | Project | Instance | Date | Release|
 | ------------- | ------------- | ------------- | ------------- |
-| OpenC2  | lib  | Date  | Release  |
-| OpenC2Test | Production | Date | Release |
 | OpenC2 | lib | Date | Release |
 | OpenC2Test | Production | Date | Release |
 |   | Alpha | Date | Release |
