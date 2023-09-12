@@ -2,40 +2,16 @@
 https://github.com/orgs/sFractal-Podii/projects/1
 
 # GitHub Links
-* OpenC2
-   - [dev](https://github.com/sFractal-Podii/openc2/tree/develop)
-   - [main](https://github.com/sFractal-Podii/openc2)
-   - [rel](https://github.com/sFractal-Podii/openc2/releases)
-
 
 | Project | Dev | Main | Releases |
 | ------------- | ------------- | ------------- | ------------- |
 | OpenC2 | [dev](https://github.com/sFractal-Podii/openc2/tree/develop) | [main](https://github.com/sFractal-Podii/openc2) | [rel](https://github.com/sFractal-Podii/openc2/releases) |
-
-
-| Project | Ver | link |
-| ------------- | ------------- | ------------- |
-| OpenC2 | dev | [link](https://github.com/sFractal-Podii/openc2/tree/develop) |
-|   | main | [link](https://github.com/sFractal-Podii/openc2) |
-|   | rel | [link](https://github.com/sFractal-Podii/openc2/releases) |
-| OpenC2Test | dev | link |
-|   | main | link |
-|   | rel | link |
-| QuadBlockQuiz | dev | link |
-|   | main | link |
-|   | rel | link |
-| TwinklyMaHa | dev | link |
-|   | main | link |
-|   | rel | link |
-| TwinklyHaHa | dev | link |
-|   | main | link |
-|   | rel | link |
-| BlinkyMaHa | dev | link |
-|   | main | link |
-|   | rel | link |
-| BlinkyHaHa | dev | link |
-|   | main | link |
-|   | rel | link |
+| OpenC2Test | [dev]() | [main]() | [rel]() |
+| QuadBlockQuiz | [dev]() | [main]() | [rel]() |
+| TwinklyMaHa | [dev]() | [main]() | [rel]() |
+| TwinklyHaHa | [dev]() | [main]() | [rel]() |
+| BlinkyMaHa | [dev]() | [main]() | [rel]() |
+| BlinkyHaHa | [dev]() | [main]() | [rel]() |
 
 # Instance Links
 
