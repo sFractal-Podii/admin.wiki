@@ -17,11 +17,11 @@ https://github.com/orgs/sFractal-Podii/projects/1
 
 | Project | Staging | Alpha | Production |
 | ------------- | ------------- | ------------- | ------------- |
-| OpenC2 | [staging]() | [alpha]() | [rel]() |
-| OpenC2Test | [staging]() | [alpha]() | [rel]() |
-| QuadBlockQuiz | [staging]() | [alpha]() | [rel]() |
-| TwinklyMaHa | [staging]() | [alpha]() | [rel]() |
-| TwinklyHaHa | [staging]() | [alpha]() | [rel]() |
+| OpenC2 | -- | -- | -- |
+| OpenC2Test | [staging](https://openc-c2-test-q353uyxfhq-uk.a.run.app/run_script) | -- | -- |
+| QuadBlockQuiz | [staging](https://quadquiz-staging-q353uyxfhq-uk.a.run.app/) | [alpha](https://quadquiz-alpha-q353uyxfhq-uk.a.run.app/) | [prod](https://quadquiz-q353uyxfhq-uk.a.run.app/) |
+| TwinklyMaHa | [staging](https://twinklymaha-staging-q353uyxfhq-uk.a.run.app/) | [alpha](https://twinklymaha-alpha-q353uyxfhq-uk.a.run.app/) | [prod](https://twinklymaha-prod-q353uyxfhq-uk.a.run.app/) |
+| TwinklyHaHa | [staging](http://34.145.224.24:4000/twinkly) | [alpha](http://35.236.211.115:4000/twinkly) | [prod](http://34.86.186.175:4000/twinkly) |
 
 # Status
 
@@ -37,8 +37,8 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | TwinklyMaHa | Production | Date | Release |
 |   | Alpha | Date | Release |
 |   | Staging | Date | Release |
-| TwinklyHaHa | Production | Date | Release |
-|   | Alpha | Date | Release |
-|   | Staging | Date | Release |
+| TwinklyHaHa | Production | old | 0.4.2 |
+|   | Alpha | old | 0.4.2 |
+|   | Staging | 11-Sep-2023 | 0.4.3 |
 | BlinkyMaHa | lib | 27-Apr-2023 | v0.1.1-develop |
 | BinkyHaHa | lib | 18-Apr-2023 | v0.5.0-develop |
