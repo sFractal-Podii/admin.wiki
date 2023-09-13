@@ -27,7 +27,7 @@ https://github.com/orgs/sFractal-Podii/projects/1
 
 | Project | Instance | Date | Release|
 | ------------- | ------------- | ------------- | ------------- |
-| OpenC2 | lib | Date | Release |
+| OpenC2 | lib | 7-Aug-2023 | v0.1.1-prod |
 | OpenC2Test | Production | Date | Release |
 |   | Alpha | Date | Release |
 |   | Staging | Date | Release |
@@ -40,5 +40,5 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | TwinklyHaHa | Production | Date | Release |
 |   | Alpha | Date | Release |
 |   | Staging | Date | Release |
-| BlinkyMaHa | Production | Date | Release |
-| BinkyHaHa | Production | Date | Release |
+| BlinkyMaHa | lib | 27-Apr-2023 | v0.1.1-develop |
+| BinkyHaHa | lib | 18-Apr-2023 | v0.5.0-develop |
