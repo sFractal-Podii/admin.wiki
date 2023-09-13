@@ -28,9 +28,9 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | Project | Instance | Date | Release|
 | ------------- | ------------- | ------------- | ------------- |
 | OpenC2 | lib | 7-Aug-2023 | v0.1.1-prod |
-| OpenC2Test | Production | Date | Release |
-|   | Alpha | Date | Release |
-|   | Staging | Date | Release |
+| OpenC2Test | Production | 13-Jul-2023 | v0.3.0 |
+|   | Alpha | 13-Jul-2023 | v0.3.0 |
+|   | Staging | 13-Jul-2023 | v0.3.0 |
 | QuadBlockQuiz | Production | Date | Release |
 |   | Alpha | Date | Release |
 |   | Staging | Date | Release |
