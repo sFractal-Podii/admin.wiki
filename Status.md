@@ -28,15 +28,13 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | Project | Instance | Date | Release|
 | ------------- | ------------- | ------------- | ------------- |
 | OpenC2 | lib | 7-Aug-2023 | v0.1.1-prod |
-| OpenC2Test | Production | 13-Jul-2023 | v0.3.0 |
-|   | Alpha | 13-Jul-2023 | v0.3.0 |
-|   | Staging | 13-Jul-2023 | v0.3.0 |
-| QuadBlockQuiz | Production | Date | Release |
-|   | Alpha | Date | Release |
-|   | Staging | Date | Release |
-| TwinklyMaHa | Production | Date | Release |
-|   | Alpha | Date | Release |
-|   | Staging | Date | Release |
+| OpenC2Test | Staging | 11-Sep-2023 | v0.3.0 |
+| QuadBlockQuiz | Production | old | 0.26.0 |
+|   | Alpha | old | 0.26.0  |
+|   | Staging | 11-Sep-2023 | 0.28.0 |
+| TwinklyMaHa | Production | old | 0.9.0 |
+|   | Alpha | old | 0.9.0 |
+|   | Staging | 11-Sep-2023 | 0.10.0  |
 | TwinklyHaHa | Production | old | 0.4.2 |
 |   | Alpha | old | 0.4.2 |
 |   | Staging | 11-Sep-2023 | 0.4.3 |
