@@ -23,21 +23,22 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | TwinklyMaHa | [staging](https://twinklymaha-staging-q353uyxfhq-uk.a.run.app/) | [alpha](https://twinklymaha-alpha-q353uyxfhq-uk.a.run.app/) | [prod](https://twinklymaha-prod-q353uyxfhq-uk.a.run.app/) |
 | TwinklyHaHa | [staging](http://34.145.224.24:4000/twinkly) | [alpha](http://35.236.211.115:4000/twinkly) | [prod](http://34.86.186.175:4000/twinkly) |
 
+
 # Status
 
-| Project | Instance | Date | Release|
-| ------------- | ------------- | ------------- | ------------- |
-| OpenC2 | lib | 22-Sep-2023 | v0.2.2-develop |
-| OpenC2Test | develop | 15-Sep-2023 | v0.3.1-develop |
-|            | Staging | 11-Sep-2023 | v0.3.0 |
+| Project | Instance | Date | Release| SBOM |
+| ------------- | ------------- | ------------- | ------------- |--------------|
+| OpenC2 | lib | 22-Sep-2023 | v0.2.2-develop | Uploaded |
+| OpenC2Test | develop | 15-Sep-2023 | v0.3.1-develop | Uploaded |
+|            | Staging | 11-Sep-2023 | v0.3.0 | Uploaded |
 | QuadBlockQuiz | Production | old | 0.26.0 |
 |   | Alpha | old | 0.26.0  |
 |   | Staging | 15-Sep-2023 | 0.28.1 |
-| TwinklyMaHa | Production | 2-Oct-2023 | 0.10.1 |
-|   | Alpha | 2-Oct-2023 | 0.10.1 |
-|   | Staging | 2-Oct-2023 | 0.10.2  |
+| TwinklyMaHa | Production | 2-Oct-2023 | 0.10.1 | Uploaded |
+|   | Alpha | 2-Oct-2023 | 0.10.1 | Uploaded |
+|   | Staging | 2-Oct-2023 | 0.10.2  | Uploaded |
 | TwinklyHaHa | Production | old | 0.4.2 |
 |   | Alpha | old | 0.4.2 |
 |   | Staging | 11-Sep-2023 | 0.4.3 |
-| BlinkyMaHa | lib | 27-Apr-2023 | v0.1.1-develop |
-| BinkyHaHa | lib | 18-Apr-2023 | v0.5.0-develop |
+| BlinkyMaHa | lib | 27-Apr-2023 | v0.1.1-develop | Uploaded |
+| BinkyHaHa | lib | 18-Apr-2023 | v0.5.0-develop | Uploaded |
