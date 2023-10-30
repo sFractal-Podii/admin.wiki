@@ -38,8 +38,8 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | TwinklyMaHa | Production | 12-Oct-2023 | 0.11.2 | Uploaded |
 |   | Alpha | 12-Oct-2023 | 0.11.2 | Uploaded |
 |   | Staging | 12-Oct-2023 | 0.11.3  | Uploaded |
-| TwinklyHaHa | Production | 27-oct-2023  | 0.5.1 |
-|   | Alpha | 27-oct-2023 | 0.5.1 |
+| TwinklyHaHa | Production | 27-oct-2023  | 0.5.1 | Uploaded |
+|   | Alpha | 27-oct-2023 | 0.5.1 | Uploaded |
 |   | Staging | 30-oct-2023  | 0.5.2 |
 | BlinkyMaHa | lib | 27-Apr-2023 | v0.1.1-develop | Uploaded |
 | BinkyHaHa | lib | 18-Apr-2023 | v0.5.0-develop | Uploaded |
