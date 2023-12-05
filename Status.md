@@ -37,7 +37,7 @@ https://github.com/orgs/sFractal-Podii/projects/1
 |   | Staging | 14-Nov-2023 | 0.28.4 | Uploaded |
 | TwinklyMaHa | Production | 12-Oct-2023 | 0.11.2 | Uploaded |
 |   | Alpha | 12-Oct-2023 | 0.11.2 | Uploaded |
-|   | Staging | 12-Oct-2023 | 0.11.3  | Uploaded |
+|   | Staging | 05-Dec-2023 |  0.12.3  | Uploaded |
 | TwinklyHaHa | Production | 27-oct-2023  | 0.5.1 | Uploaded |
 |   | Alpha | 27-oct-2023 | 0.5.1 | Uploaded |
 |   | Staging | 30-oct-2023  | 0.5.2 |
