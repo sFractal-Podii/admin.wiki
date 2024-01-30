@@ -35,8 +35,8 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | QuadBlockQuiz | Production | 14-Nov-2023 | 0.28.3| Uploaded |
 |   | Alpha | 21-Nov-2023 | 0.28.4 | Uploaded |
 |   | Staging | 01-Dec-2023 | 0.28.5 | Uploaded |
-| TwinklyMaHa | Production | 07-Dec-2023 | 0.12.3 | Uploaded |
-|   | Alpha | 06-Dec-2023 | 0.12.3 | Uploaded |
+| TwinklyMaHa | Production | 07-Dec-2023 | 0.13.4 | Uploaded |
+|   | Alpha | 06-Dec-2023 | 0.13.4 | Uploaded |
 |   | Staging | 06-Dec-2023 |  0.12.4  | Uploaded |
 | TwinklyHaHa | Production | 27-oct-2023  | 0.5.1 | Uploaded |
 |   | Alpha | 27-oct-2023 | 0.5.1 | Uploaded |
