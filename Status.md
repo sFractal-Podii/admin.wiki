@@ -33,8 +33,8 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | OpenC2Test | develop | 30-Jan-2024| v0.5.1-develop | Uploaded |
 |            | Staging | 30-Jan-2024 | v0.5.1 | Uploaded |
 | QuadBlockQuiz | Production | 29-Mar-2024 | 0.29.10| Uploaded |
-|   | Alpha | 29-Mar-2024| 0.29.10 | Uploaded |
-|   | Staging |30-Mar-2024 | 1.0.0 | Uploaded |
+|   | Alpha | 30-Mar-2024| 1.0.1 | Uploaded |
+|   | Staging |30-Mar-2024 | 1.0.1 | Uploaded |
 | TwinklyMaHa | Production | 30-Jan-2024 | 0.13.4 | Uploaded |
 |   | Alpha |  30-Jan-2024 | 0.13.4 | Uploaded |
 |   | Staging |  30-Jan-2024 |  0.13.5  | Uploaded |
