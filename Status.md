@@ -40,6 +40,6 @@ https://github.com/orgs/sFractal-Podii/projects/1
 |               | Staging     | 30-Jan-2024 | 0.13.5            | Uploaded |
 | TwinklyHaHa   | Production  | 27-oct-2023 | 0.5.1             | Uploaded |
 |               | Alpha       | 27-oct-2023 | 0.5.1             | Uploaded |
-|               | Staging     | 30-oct-2023 | 0.5.2             |
+|               | Staging     | 30-oct-2023 | 0.5.2             |          |
 | BlinkyMaHa    | lib         | 27-Apr-2023 | 0.1.1-develop     | Uploaded |
 | BinkyHaHa     | lib         | 18-Apr-2023 | 0.5.0-develop     | Uploaded |
