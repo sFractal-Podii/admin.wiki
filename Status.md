@@ -26,20 +26,19 @@ https://github.com/orgs/sFractal-Podii/projects/1
 
 # Status
 
-| Project        | Instance    | Date        | Release       | SBOM     |
-| -------------- | ----------- | ----------- | ------------- | -------- |
-| OpenC2         | lib-develop | 12-oct-2023 | 0.3.2-develop | Uploaded |
-|                | lib-main    | 19-oct-2023 | 0.3.2         | Uploaded |
-| OpenC2Producer | develop     | 30-Jan-2024 | 0.5.1-develop | Uploaded |
-|                | Staging     | 04-Mar-2025 | 0.5.2-dev     | Uploaded |
-| QuadBlockQuiz  | Production  | 07-Jan-2025 | 1.11.13       | Uploaded |
-|                | Alpha       | 07-Jan-2025 | 1.11.13-alpha | Uploaded |
-|                | Staging     | 04-Mar-2025 | 1.11.14-dev   | Uploaded |
-| TwinklyMaHa    | Production  | 30-Jan-2024 | 0.13.4        | Uploaded |
-|                | Alpha       | 30-Jan-2024 | 0.13.4        | Uploaded |
-|                | Staging     | 04-Mar-2025 | 0.13.6-dev    | Uploaded |
-| TwinklyHaHa    | Production  | 27-oct-2023 | 0.5.1         | Uploaded |
-|                | Alpha       | 27-oct-2023 | 0.5.1         | Uploaded |
-|                | Staging     | 04-Mar-2025 | 0.5.2-dev     |          |
-| BlinkyMaHa     | lib         | 27-Apr-2023 | 0.1.1-develop | Uploaded |
-| BinkyHaHa      | lib         | 18-Apr-2023 | 0.5.0-develop | Uploaded |
+| Project        | Instance    | Date        | Release               | SBOM     |
+| -------------- | ----------- | ----------- | --------------------- | -------- |
+| OpenC2         | lib-develop | 12-oct-2023 | 0.3.2-develop         | Uploaded |
+|                | lib-main    | 19-oct-2023 | 0.3.2                 | Uploaded |
+| OpenC2Producer | Staging     | 01-Jul-2025 | 0.5.2-dev             | Uploaded |
+| QuadBlockQuiz  | Production  | 01-Jul-2025 | 1.1.15                | Uploaded |
+|                | Alpha       | 01-Jul-2025 | 1.1.15-alpha          | Uploaded |
+|                | Staging     | 01-Jul-2025 | 1.1.16-dev            | Uploaded |
+| TwinklyMaHa    | Production  | 01-Jul-2025 | 0.13.7                | Uploaded |
+|                | Alpha       | 01-Jul-2025 | 0.13.7.1-alpha        | Uploaded |
+|                | Staging     | 01-Jul-2025 | 0.13.7-dev            | Uploaded |
+| TwinklyHaHa    | Production  | 02-Jul-2025 | 0.5.5                 | Uploaded |
+|                | Alpha       | 02-Jul-2025 | 0.5.5-hotfix-11-alpha | Uploaded |
+|                | Staging     | 02-Jul-2025 | 0.5.6-dev             |          |
+| BlinkyMaHa     | lib         | 27-Apr-2023 | 0.1.1-develop         | Uploaded |
+| BinkyHaHa      | lib         | 18-Apr-2023 | 0.5.0-develop         | Uploaded |
