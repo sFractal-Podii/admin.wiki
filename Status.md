@@ -28,12 +28,12 @@ https://github.com/orgs/sFractal-Podii/projects/1
 
 | Project        | Instance    | Date        | Release              | SBOM     |
 | -------------- | ----------- | ----------- | -------------------- | -------- |
-| OpenC2         | lib-develop | 12-oct-2023 | 0.3.2-develop        | Uploaded |
-|                | lib-main    | 19-oct-2023 | 0.3.2                | Uploaded |
+| OpenC2         | lib-develop | 12-Oct-2023 | 0.3.2-develop        | Uploaded |
+|                | lib-main    | 19-Oct-2023 | 0.3.2                | Uploaded |
 | OpenC2Producer | Staging     | 28-Oct-2025 | 0.5.2-dev            | Uploaded |
-| QuadBlockQuiz  | Production  | 01-Jul-2025 | 1.1.15               | Uploaded |
+| QuadBlockQuiz  | Production  | 29-Oct-2025 | 1.1.17               | Uploaded |
 |                | Alpha       | 28-Oct-2025 | 1.1.16-alpha         | Uploaded |
-|                | Staging     | 28-Oct-2025 | 1.1.16-dev           | Uploaded |
+|                | Staging     | 29-Oct-2025 | 1.1.18-dev           | Uploaded |
 | TwinklyMaHa    | Production  | 28-Oct-2025 | 0.13.8               | Uploaded |
 |                | Alpha       | 28-Oct-2025 | 0.13.8-alpha         | Uploaded |
 |                | Staging     | 28-Oct-2025 | 0.13.9-dev           | Uploaded |
