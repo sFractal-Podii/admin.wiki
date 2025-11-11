@@ -30,15 +30,15 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | -------------- | ----------- | ----------- | -------------------- | -------- |
 | OpenC2         | lib-develop | 12-Oct-2023 | 0.3.2-develop        | Uploaded |
 |                | lib-main    | 19-Oct-2023 | 0.3.2                | Uploaded |
-| OpenC2Producer | Staging     | 28-Oct-2025 | 0.5.2-dev            | Uploaded |
+| OpenC2Producer | Staging     | 11-Nov-2025 | 0.5.2-dev            | Uploaded |
 | QuadBlockQuiz  | Production  | 29-Oct-2025 | 1.1.17               | Uploaded |
 |                | Alpha       | 28-Oct-2025 | 1.1.16-alpha         | Uploaded |
-|                | Staging     | 29-Oct-2025 | 1.1.18-dev           | Uploaded |
+|                | Staging     | 11-Nov-2025 | 1.1.18-dev           | Uploaded |
 | TwinklyMaHa    | Production  | 28-Oct-2025 | 0.13.8               | Uploaded |
 |                | Alpha       | 28-Oct-2025 | 0.13.8-alpha         | Uploaded |
-|                | Staging     | 28-Oct-2025 | 0.13.9-dev           | Uploaded |
+|                | Staging     | 11-Nov-2025 | 0.13.9-dev           | Uploaded |
 | TwinklyHaHa    | Production  | 28-Oct-2025 | 0.5.6                | Uploaded |
 |                | Alpha       | 28-Oct-2025 | 0.5.6-hotfix-1-alpha | Uploaded |
-|                | Staging     | 28-Oct-2025 | 0.5.7-dev            | Uploaded |
+|                | Staging     | 11-Nov-2025 | 0.5.7-dev            | Uploaded |
 | BlinkyMaHa     | lib         | 27-Apr-2023 | 0.1.1-develop        | Uploaded |
 | BinkyHaHa      | lib         | 18-Apr-2023 | 0.5.0-develop        | Uploaded |
