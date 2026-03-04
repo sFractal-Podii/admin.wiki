@@ -22,7 +22,7 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | OpenC2Producer | [staging](https://openc-c2-producer-staging-447517973266.us-east4.run.app) | --                                                          | --                                                        |
 | QuadBlockQuiz  | [staging](https://quadquiz-staging-q353uyxfhq-uk.a.run.app/)               | [alpha](https://quadquiz-alpha-q353uyxfhq-uk.a.run.app/)    | [prod](https://quadquiz-q353uyxfhq-uk.a.run.app/)         |
 | TwinklyMaHa    | [staging](https://twinklymaha-staging-q353uyxfhq-uk.a.run.app/)            | [alpha](https://twinklymaha-alpha-q353uyxfhq-uk.a.run.app/) | [prod](https://twinklymaha-prod-q353uyxfhq-uk.a.run.app/) |
-| TwinklyHaHa    | [staging](http://34.145.224.24:4000/twinkly)                               | [alpha](http://35.236.211.115:4000/twinkly)                 | [prod](http://34.86.186.175:4000/twinkly)                 |
+| TwinklyHaHa    | [staging](https://twinklyhaha-staging-447517973266.us-east4.run.app/twinkly)                               | [alpha](https://twinklyhaha-alpha-447517973266.us-east4.run.app/twinkly)                 | [prod](https://twinklyhaha-447517973266.us-east4.run.app/twinkly)                 |
 
 # Status
 
