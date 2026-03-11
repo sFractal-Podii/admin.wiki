@@ -33,7 +33,7 @@ https://github.com/orgs/sFractal-Podii/projects/1
 | OpenC2Producer | Staging     | 11-Nov-2025 | 0.5.2-dev            | Uploaded |
 | QuadBlockQuiz  | Production  | 29-Oct-2025 | 1.1.17               | Uploaded |
 |                | Alpha       | 28-Oct-2025 | 1.1.16-alpha         | Uploaded |
-|                | Staging     | 11-Nov-2025 | 1.1.18-dev           | Uploaded |
+|                | Staging     | 25-Feb-2026 | 1.1.18-dev           | Uploaded |
 | TwinklyMaHa    | Production  | 10-Mar-2026 | 0.13.9               | Uploaded |
 |                | Alpha       | 09-Mar-2026 | 0.13.9-hotfix-alpha  | Uploaded |
 |                | Staging     | 09-Mar-2026 | 0.13.9-dev           | Uploaded |
